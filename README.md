@@ -8,8 +8,6 @@ My background is fullstack development, but my current focus is on:
 - **Data pipelines, stateful systems, and APIs**
 - **Applied AI**, integrated into real products rather than demos
 
----
-
 ## What I Work With
 
 **Data & Backend**
