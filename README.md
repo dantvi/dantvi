@@ -1,35 +1,32 @@
-# Welcome to My Profile!  
+# Hi, I'm Daniel Tving
 
-👋 Hi, I'm Daniel Tving! I'm a full-stack developer passionate about building scalable, efficient, and user-friendly web applications. My expertise lies in **React, Node.js, Express, and SQL**, but I enjoy working across the entire stack.
+I’m a **Fullstack Developer with a strong focus on Data Engineering and backend systems**.  
+I enjoy building reliable, scalable solutions that are ready for production, where data flows, system design, and infrastructure matter as much as the user experience.
 
-🌍 **Portfolio:** [DT Code](https://dtcode.se/)  
-📍 Based in Stockholm, Sweden  
-🎯 Currently finalizing my Full Stack Developer studies.  
+My background is fullstack development, but my current focus is on:
+- **Data engineering & backend architecture**
+- **Data pipelines, stateful systems, and APIs**
+- **Applied AI**, integrated into real products rather than demos
 
-## Languages and Tools  
-<code><img height="40" alt="HTML" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"></code>
-<code><img height="40" alt="CSS" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg"></code>
-<code><img height="40" alt="Bootstrap" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg"></code>
-<code><img height="40" alt="JavaScript" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"></code>
-<code><img height="40" alt="TypeScript" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg"></code>
-<code><img height="40" alt="React" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg"></code>
+---
 
-<code><img height="40" alt="Node.js" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg"></code>
-<code><img height="40" alt="Express" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg"></code>
-<code><img height="40" alt="PostgreSQL" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg"></code>
-<code><img height="40" alt="MongoDB" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg"></code>
+## What I Work With
 
-<code><img height="40" alt="Git" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg"></code>
-<code><img height="40" alt="Heroku" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/heroku/heroku-original.svg"></code>
+**Data & Backend**
+- Data Engineering, ETL pipelines
+- SQL (PostgreSQL, MySQL)
+- Backend development & REST APIs
+- Cloud infrastructure
 
-<code><img height="40" alt="Jira" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jira/jira-original.svg"></code>
-<code><img height="40" alt="Figma" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg"></code>
+**Applied AI**
+- Context-aware AI systems
+- AI integration in production environments
+- Machine learning concepts (practical use)
 
-<code><img height="40" alt="Firebase" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg"></code>
+**Fullstack Foundation**
+- JavaScript / TypeScript
+- Node.js, Express
+- React
+- Docker
 
-## 📩 Contact Me  
-[LinkedIn](https://www.linkedin.com/in/daniel-tving) | [Frontend Mentor](https://www.frontendmentor.io/profile/dantvi) | [freeCodeCamp](https://www.freecodecamp.org/dantvi)  
-
-<!---
-Icons: https://github.com/devicons/devicon
---->
+Always interested in building and learning better data-driven systems
