@@ -1,4 +1,4 @@
-# Hi, I'm Daniel Tving
+# Hi, I'm Daniel
 
 I’m a **Fullstack Developer with a strong focus on Data Engineering and backend systems**.  
 I enjoy building reliable, scalable solutions that are ready for production, where data flows, system design, and infrastructure matter as much as the user experience.
