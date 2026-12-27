@@ -1,30 +1,16 @@
 # Hi, I'm Daniel
 
-I’m a **Fullstack Developer with a strong focus on Data Engineering and backend systems**.  
-I enjoy building reliable, scalable solutions that are ready for production, where data flows, system design, and infrastructure matter as much as the user experience.
+I build AI and data pipelines in systems where the rules matter.
 
-My background is fullstack development, but my current focus is on:
-- **Data engineering & backend architecture**
-- **Data pipelines, stateful systems, and APIs**
-- **Applied AI**, integrated into real products rather than demos
+I work at Wndy, a Swedish HR-tech company, on RAG that cites its sources, retrieval evaluation and meeting transcription. That code is private, so I describe the work here instead:
 
-## What I Work With
+- [RAG that shows its sources](https://steiger.se/projects/rag-with-sources)
+- [Meeting transcription that survives failure](https://steiger.se/projects/meeting-transcription)
 
-**Data & Backend**
-- Data Engineering, ETL pipelines
-- SQL (PostgreSQL, MySQL)
-- Backend development & REST APIs
-- Cloud infrastructure
+**On GitHub:** [`regula`](https://github.com/dantvi/regula) is my own project on Swedish regulations. It is unfinished, and the README says what works and what doesn't. Most of the older repos are exercises from when I learned to code.
 
-**Applied AI**
-- Context-aware AI systems
-- AI integration in production environments
-- Machine learning concepts (practical use)
+**I work with:** TypeScript, Python, Node.js, React, PostgreSQL, MongoDB, Azure OpenAI, Google Cloud, Docker
 
-**Fullstack Foundation**
-- JavaScript / TypeScript
-- Node.js, Express
-- React
-- Docker
+Before tech I worked in psychiatric care for four and a half years, most of them as a registered nurse.
 
-Always interested in building and learning better data-driven systems
+[steiger.se](https://steiger.se) · [LinkedIn](https://www.linkedin.com/in/danieltving/)
