@@ -13,4 +13,4 @@ I work at Wndy, a Swedish HR-tech company, on RAG that cites its sources, retrie
 
 Before tech I worked in psychiatric care for four and a half years, most of them as a registered nurse.
 
-[steiger.se](https://steiger.se) · [LinkedIn](https://www.linkedin.com/in/danieltving/)
+[steiger.se](https://steiger.se) · [LinkedIn](https://www.linkedin.com/in/danielanderssonsteiger/)
