@@ -2,7 +2,7 @@
 
 I build AI and data pipelines in systems where the rules matter.
 
-I work at Wndy, a Swedish HR-tech company, on RAG that cites its sources, retrieval evaluation and meeting transcription. That code is private, so I describe the work here instead:
+I work at Wndy, a Swedish HR-tech company, on RAG that shows its sources, retrieval evaluation and meeting transcription. That code is private, so I describe the work here instead:
 
 - [RAG that shows its sources](https://steiger.se/projects/rag-with-sources)
 - [Meeting transcription that survives failure](https://steiger.se/projects/meeting-transcription)
